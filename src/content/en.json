@@ -1,0 +1,1853 @@
+{
+ "meta": {
+  "home": {
+   "title": "Al Raas Commodities Trading FZCO",
+   "description": "Al Raas Commodities Trading FZCO, a Dubai-based commodities trader: petroleum products, metal ores, steel, non-ferrous metals and ferroalloys, industrial chemicals and mineral fertilisers, supplied direct from producers with full shipping documentation."
+  },
+  "products": {
+   "title": "Products | Al Raas",
+   "description": "Al Raas Commodities Trading FZCO, a Dubai-based commodities trader: petroleum products, metal ores, steel, non-ferrous metals and ferroalloys, industrial chemicals and mineral fertilisers, supplied direct from producers with full shipping documentation."
+  },
+  "about": {
+   "title": "About Al Raas | Al Raas",
+   "description": "Al Raas Commodities Trading FZCO, a Dubai-based commodities trader: petroleum products, metal ores, steel, non-ferrous metals and ferroalloys, industrial chemicals and mineral fertilisers, supplied direct from producers with full shipping documentation."
+  },
+  "contact": {
+   "title": "Contact | Al Raas",
+   "description": "Al Raas Commodities Trading FZCO, a Dubai-based commodities trader: petroleum products, metal ores, steel, non-ferrous metals and ferroalloys, industrial chemicals and mineral fertilisers, supplied direct from producers with full shipping documentation."
+  }
+ },
+ "categories": [
+  {
+   "id": "petroleum",
+   "name": "Petroleum products",
+   "title": "Refined products for international markets beyond the UAE",
+   "text": "Wholesale supply of refined petroleum products to international markets outside the UAE: diesel fuel, fuel oil, gasoline, jet kerosene and naphtha, on spot terms or under long-term supply agreements, with logistics and storage arranged to the client’s schedule.",
+   "products": [
+    "diesel",
+    "fuel-oil",
+    "gasoline",
+    "jet-fuel",
+    "naphtha"
+   ]
+  },
+  {
+   "id": "fertilisers",
+   "name": "Mineral fertilisers",
+   "title": "Nitrogen, phosphate and potash fertilisers in bulk or in big bags",
+   "text": "Urea, ammonium nitrate, MAP, NPK and potassium chloride for distributors, blenders and agricultural producers, in bulk or in big bags, by rail and sea.",
+   "products": [
+    "map",
+    "ammonium-nitrate",
+    "urea",
+    "npk",
+    "potassium-chloride"
+   ]
+  },
+  {
+   "id": "ores",
+   "name": "Metal ores",
+   "title": "Ores and concentrates with the chemistry confirmed on every lot",
+   "text": "Iron, copper, manganese and chrome ores and concentrates for metallurgical plants, with the chemical composition of every lot confirmed by sampling and assay.",
+   "products": [
+    "metal-ores"
+   ]
+  },
+  {
+   "id": "steel",
+   "name": "Steel and steel products",
+   "title": "Steel products made to GOST, EN and ASTM standards",
+   "text": "Billets, slabs, reinforcing bar, flat-rolled products, pipe and sections in line with GOST, EN and ASTM standards, with grades, sizes and tolerances fixed in the contract.",
+   "products": [
+    "steel"
+   ]
+  },
+  {
+   "id": "nonferrous",
+   "name": "Non-ferrous metals",
+   "title": "Primary non-ferrous metals and ferroalloys from producers",
+   "text": "Aluminium, copper, zinc, nickel and lead, as well as ferroalloys, from primary producers for manufacturers, steelmakers and traders.",
+   "products": [
+    "non-ferrous-metals"
+   ]
+  },
+  {
+   "id": "chemicals",
+   "name": "Industrial chemicals",
+   "title": "Basic chemicals delivered under dangerous goods rules",
+   "text": "Supply of basic chemicals (acids, alkalis, methanol and sulphur) to industrial plants, in compliance with the requirements for the carriage of dangerous goods.",
+   "products": [
+    "sulphur",
+    "sulphuric-acid",
+    "phosphoric-acid",
+    "methanol"
+   ]
+  }
+ ],
+ "products": {
+  "diesel": {
+   "category": "petroleum",
+   "name": "Diesel fuel EN 590",
+   "short": "Diesel fuel EN 590",
+   "grade": "ULSD 10 ppm, EN 590 / Euro 5",
+   "summary": "Ultra-low-sulphur automotive diesel, 10 ppm, to EN 590, for industrial and commercial consumers, spot or under long-term contracts.",
+   "lead": "Ultra-low-sulphur diesel fuel to EN 590 (Euro 5), supplied to industrial and commercial clients in international markets outside the UAE.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Automotive diesel fuel with a sulphur content of not more than 10 mg/kg, meeting EN 590 (equivalent to GOST 32511-2013, class K5). Summer, winter and arctic grades are supplied according to the climate at destination; the cold-filter plugging point and any additional requirements are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Road transport and fleets, construction and mining equipment, power generators, agriculture, industrial and commercial consumers."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "Al Raas supplies diesel in road tankers, rail tank cars, ex-tank from storage or by vessel, on FCA, FOB, CFR, CIF or DAP terms. We work both on spot cargoes and under long-term supply agreements, with logistics and storage arranged to the client’s consumption schedule."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of Quality and Quantity issued by an independent inspector at loading, refinery quality certificate, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Product",
+     "Ultra-low-sulphur diesel (ULSD), 10 ppm, EN 590 / Euro 5"
+    ],
+    [
+     "HS code",
+     "2710 19"
+    ],
+    [
+     "Transport",
+     "UN 1202 DIESEL FUEL, Class 3, PG III"
+    ],
+    [
+     "Delivery",
+     "Road tankers, rail tank cars, ex-tank or by vessel; FCA, FOB, CFR, CIF, DAP"
+    ],
+    [
+     "Contracts",
+     "Spot cargoes and long-term supply agreements"
+    ],
+    [
+     "Documents",
+     "Certificate of Quality and Quantity from an independent inspector at loading; SDS"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "EN 590, 10 ppm",
+     "head": [
+      "Parameter",
+      "EN 590 limit"
+     ],
+     "rows": [
+      [
+       "Cetane number, min",
+       "51.0"
+      ],
+      [
+       "Cetane index, min",
+       "46.0"
+      ],
+      [
+       "Density at 15 °C, kg/m³",
+       "820.0 – 845.0"
+      ],
+      [
+       "Polycyclic aromatic hydrocarbons, % (m/m), max",
+       "8.0"
+      ],
+      [
+       "Sulphur, mg/kg, max",
+       "10.0"
+      ],
+      [
+       "Flash point, °C",
+       "above 55"
+      ],
+      [
+       "Carbon residue (on 10 % distillation residue), % (m/m), max",
+       "0.30"
+      ],
+      [
+       "Ash, % (m/m), max",
+       "0.010"
+      ],
+      [
+       "Water, mg/kg, max",
+       "200"
+      ],
+      [
+       "Total contamination, mg/kg, max",
+       "24"
+      ],
+      [
+       "Copper strip corrosion (3 h at 50 °C)",
+       "Class 1"
+      ],
+      [
+       "FAME content, % (V/V), max",
+       "7.0"
+      ],
+      [
+       "Oxidation stability, g/m³, max",
+       "25"
+      ],
+      [
+       "Lubricity, WSD at 60 °C, µm, max",
+       "460"
+      ],
+      [
+       "Viscosity at 40 °C, mm²/s",
+       "2.000 – 4.500"
+      ],
+      [
+       "Distillation: recovered at 250 °C, % (V/V)",
+       "< 65"
+      ],
+      [
+       "Distillation: recovered at 350 °C, % (V/V), min",
+       "85"
+      ],
+      [
+       "Distillation: 95 % (V/V) recovered at, °C, max",
+       "360"
+      ],
+      [
+       "Cold filter plugging point (CFPP), °C",
+       "By climatic grade (summer, winter, arctic)"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. Limits of EN 590 for automotive diesel; GOST 32511-2013 (EN 590 modified), ecological class K5, is equivalent. The edition, climatic grade and any additional requirements are fixed in the contract. Quality and quantity are certified at loading by an independent inspector."
+    }
+   ],
+   "meta": {
+    "title": "Diesel fuel EN 590 | Al Raas",
+    "description": "Ultra-low-sulphur automotive diesel, 10 ppm, to EN 590, for industrial and commercial consumers, spot or under long-term contracts."
+   }
+  },
+  "fuel-oil": {
+   "category": "petroleum",
+   "name": "Fuel oil",
+   "short": "Fuel oil",
+   "grade": "HSFO / VLSFO, ISO 8217 RMG 180 / 380",
+   "summary": "Heavy fuel oil to ISO 8217 RMG 180 and RMG 380, high- or very-low-sulphur; M100 mazut on request.",
+   "lead": "Residual fuel oil for power, industry and bunkering: RMG 180 and RMG 380 to ISO 8217, in HSFO or VLSFO quality.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Residual fuel oil meeting ISO 8217:2017, category RMG, in two viscosity grades, RMG 180 and RMG 380. Sulphur content follows the statutory limit that applies to the buyer: high-sulphur fuel oil (HSFO, up to 3.50 %) or very-low-sulphur fuel oil (VLSFO, up to 0.50 %). Fuel oil M100 to GOST 10585-2013 is available on request."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Power plants and boilers, industrial furnaces, refinery and blending feedstock, marine bunkering."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "Delivered in rail tank cars, ex-tank from storage or by vessel, on FOB, CFR, CIF or DAP terms; heated storage and transport are arranged where the grade requires it. Spot cargoes and long-term supply agreements."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of Quality and Quantity issued by an independent inspector at loading, refinery quality certificate, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Product",
+     "Heavy fuel oil (HSFO / VLSFO), RMG 180 and RMG 380; M100 on request"
+    ],
+    [
+     "HS code",
+     "2710 19"
+    ],
+    [
+     "Transport",
+     "Classification per SDS; typically UN 3082, Class 9, marine pollutant"
+    ],
+    [
+     "Delivery",
+     "Rail tank cars, ex-tank storage or by vessel; FOB, CFR, CIF, DAP"
+    ],
+    [
+     "Contracts",
+     "Spot cargoes and long-term supply agreements"
+    ],
+    [
+     "Documents",
+     "Certificate of Quality and Quantity from an independent inspector at loading; SDS"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "ISO 8217:2017, RMG 180 / RMG 380",
+     "head": [
+      "Parameter",
+      "RMG 180",
+      "RMG 380"
+     ],
+     "rows": [
+      [
+       "Kinematic viscosity at 50 °C, mm²/s, max",
+       "180.0",
+       "380.0"
+      ],
+      [
+       "Density at 15 °C, kg/m³, max",
+       "991.0",
+       "991.0"
+      ],
+      [
+       "CCAI, max",
+       "870",
+       "870"
+      ],
+      [
+       "Sulphur, % (m/m), max",
+       "Statutory: 3.50 (HSFO) or 0.50 (VLSFO)",
+       "Statutory: 3.50 (HSFO) or 0.50 (VLSFO)"
+      ],
+      [
+       "Flash point, °C, min",
+       "60.0",
+       "60.0"
+      ],
+      [
+       "Hydrogen sulphide, mg/kg, max",
+       "2.00",
+       "2.00"
+      ],
+      [
+       "Acid number, mg KOH/g, max",
+       "2.5",
+       "2.5"
+      ],
+      [
+       "Total sediment, aged, % (m/m), max",
+       "0.10",
+       "0.10"
+      ],
+      [
+       "Carbon residue (micro method), % (m/m), max",
+       "18.00",
+       "18.00"
+      ],
+      [
+       "Pour point (upper), °C, max",
+       "30",
+       "30"
+      ],
+      [
+       "Water, % (V/V), max",
+       "0.50",
+       "0.50"
+      ],
+      [
+       "Ash, % (m/m), max",
+       "0.100",
+       "0.100"
+      ],
+      [
+       "Vanadium, mg/kg, max",
+       "350",
+       "350"
+      ],
+      [
+       "Sodium, mg/kg, max",
+       "100",
+       "100"
+      ],
+      [
+       "Aluminium + silicon, mg/kg, max",
+       "60",
+       "60"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. Limits of ISO 8217:2017, residual marine fuels, category RMG. Sulphur content is set by the applicable statutory limit and agreed in the contract. Fuel oil M100 to GOST 10585-2013 is available on request. Quality and quantity are certified at loading by an independent inspector."
+    }
+   ],
+   "meta": {
+    "title": "Fuel oil | Al Raas",
+    "description": "Heavy fuel oil to ISO 8217 RMG 180 and RMG 380, high- or very-low-sulphur; M100 mazut on request."
+   }
+  },
+  "gasoline": {
+   "category": "petroleum",
+   "name": "Gasoline",
+   "short": "Gasoline",
+   "grade": "RON 92 / 95, EN 228 / Euro 5",
+   "summary": "Unleaded motor gasoline RON 92 and RON 95 to EN 228 and GOST 32513 for wholesale buyers and retail fuel networks.",
+   "lead": "Euro 5 unleaded gasoline from refineries, on spot terms or under long-term contracts, for international markets outside the UAE.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Unleaded motor gasoline, RON 92 and RON 95, with a sulphur content of not more than 10 mg/kg, meeting EN 228 and GOST 32513-2013 (class K5). Grade, octane number, distillation and summer or winter volatility class are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Wholesale supply to retail fuel networks, fuel distributors, fleets and blenders."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In rail tank cars, road tankers, ex-tank from storage or by vessel, on FCA, FOB, CFR, CIF or DAP terms. Gasoline is a class 3 flammable liquid (UN 1203); transport and storage follow dangerous goods rules."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of Quality and Quantity issued by an independent inspector at loading, refinery quality certificate, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Gasoline | Al Raas",
+    "description": "Unleaded motor gasoline RON 92 and RON 95 to EN 228 and GOST 32513 for wholesale buyers and retail fuel networks."
+   }
+  },
+  "jet-fuel": {
+   "category": "petroleum",
+   "name": "Jet fuel Jet A-1 / TS-1",
+   "short": "Jet fuel Jet A-1 / TS-1",
+   "grade": "Jet A-1 (DEF STAN 91-091), TS-1 (GOST 10227)",
+   "summary": "Aviation turbine fuel: Jet A-1 to DEF STAN 91-091 and ASTM D1655, TS-1 to GOST 10227.",
+   "lead": "Jet fuel from refineries for into-plane fuelling companies, airports and distributors.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Aviation turbine kerosene, Jet A-1 to DEF STAN 91-091 and ASTM D1655, and TS-1 to GOST 10227-86. Grade, freezing point and additive requirements are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Civil aviation fuelling, airport fuel farms and aviation fuel distributors."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In rail tank cars, ex-tank from storage or by vessel, on FCA, FOB, CFR, CIF or DAP terms, with product integrity maintained throughout the chain. Jet fuel is class 3 dangerous goods (UN 1863)."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Refinery quality certificate, Certificate of Quality and Quantity issued by an independent inspector at loading, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Jet fuel Jet A-1 / TS-1 | Al Raas",
+    "description": "Aviation turbine fuel: Jet A-1 to DEF STAN 91-091 and ASTM D1655, TS-1 to GOST 10227."
+   }
+  },
+  "naphtha": {
+   "category": "petroleum",
+   "name": "Naphtha",
+   "short": "Naphtha",
+   "grade": "Light, heavy and full-range naphtha",
+   "summary": "Straight-run naphtha (light, heavy and full range) as feedstock for petrochemicals, reforming and blending.",
+   "lead": "Petrochemical feedstock from refineries and gas processing plants for steam crackers and reformers.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Straight-run naphtha, light, heavy or full range. Density, distillation, paraffin, sulphur and aromatics content are agreed in the contract against the producer’s specification."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Steam cracker feedstock (ethylene and propylene), catalytic reforming, gasoline blending and solvent production."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In rail tank cars or by vessel, on FCA, FOB, CFR, CIF or DAP terms. Naphtha is class 3 dangerous goods (UN 1268)."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s quality certificate, Certificate of Quality and Quantity issued by an independent inspector at loading, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Naphtha | Al Raas",
+    "description": "Straight-run naphtha (light, heavy and full range) as feedstock for petrochemicals, reforming and blending."
+   }
+  },
+  "map": {
+   "category": "fertilisers",
+   "name": "Monoammonium phosphate (MAP)",
+   "short": "Monoammonium phosphate (MAP)",
+   "grade": "Phosphate fertiliser, MAP 10-46, MAP 11-52",
+   "summary": "Granulated monoammonium phosphate, the high-analysis phosphate fertiliser for direct application and blending.",
+   "lead": "Phosphate fertiliser with a high phosphorus content, supplied in bulk or bagged for distributors, blenders and farms.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Monoammonium phosphate (NH₄H₂PO₄) is a granulated phosphate fertiliser that combines nitrogen and phosphorus, in grades MAP 10-46 and MAP 11-52 (N:P₂O₅); MAP 12-52 on request. Grade, analysis and granule size follow the producer’s specification and are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Basal application for cereals, oilseeds, cotton, vegetables and fruit; raw material for NPK blends and compound fertilisers."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In bulk or in 50 kg bags and 1 t big bags, by rail and by sea, on FCA, FOB, CFR, CIF or DAP terms. Spot lots and long-term supply agreements."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s certificate of quality for every lot, independent inspection at loading, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Monoammonium phosphate (MAP) | Al Raas",
+    "description": "Granulated monoammonium phosphate, the high-analysis phosphate fertiliser for direct application and blending."
+   }
+  },
+  "ammonium-nitrate": {
+   "category": "fertilisers",
+   "name": "Ammonium nitrate (AN)",
+   "short": "Ammonium nitrate (AN)",
+   "grade": "Nitrogen fertiliser, N 34.4 %, Grade B, GOST 2-2013",
+   "summary": "Granulated ammonium nitrate with 34.4 % nitrogen min, half nitrate and half ammonium, origin Kazakhstan.",
+   "lead": "Granulated nitrogen fertiliser with fast- and slow-acting nitrogen, supplied in bags under dangerous-goods rules.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Granulated ammonium nitrate (NH₄NO₃), Grade B to GOST 2-2013, produced in the Republic of Kazakhstan. Total nitrogen not less than 34.4 % on a dry basis (typically 34.6 %), half in nitrate form that acts at once and half in ammonium form that acts over a longer period. White or slightly coloured granules free of mechanical impurities, 95 % min in the 1–4 mm range, with calcium and magnesium nitrates as a conditioning additive; static strength 7 N per granule min, 100 % free-flowing."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Top dressing and pre-sowing application for cereals, industrial crops, pasture, vegetables and fruit."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In polypropylene bags of 500 kg and 50 kg, 1,000 kg big bags on request, by rail and by sea. Ammonium nitrate is carried as UN 1942, Class 5.1 oxidiser, packing group III, so transport, storage and import permits are arranged under the IMDG Code and the rules of the destination country. Store in a closed, dry and ventilated warehouse away from heat sources, combustible materials, fuels and organic matter."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of analysis for every shipment, independent inspection at loading, Safety Data Sheet, end-user and import documents as required. The specification is given for information; the certificate of analysis for each shipment prevails."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Product",
+     "Granulated ammonium nitrate, NH₄NO₃, Grade B"
+    ],
+    [
+     "Origin",
+     "Republic of Kazakhstan"
+    ],
+    [
+     "CAS / EC",
+     "6484-52-2 / 229-347-8"
+    ],
+    [
+     "HS code",
+     "3102 30 90"
+    ],
+    [
+     "Transport",
+     "UN 1942, AMMONIUM NITRATE, Class 5.1 (oxidiser), packing group III, as per the SDS"
+    ],
+    [
+     "Packaging",
+     "Polypropylene bags of 500 kg and 50 kg; 1,000 kg big bags on request"
+    ],
+    [
+     "Storage",
+     "Closed, dry, ventilated warehouse, away from heat, combustible materials, fuels and organic matter"
+    ],
+    [
+     "Documents",
+     "Certificate of analysis per shipment; independent inspection at loading; SDS and end-user documents as required"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "Granulated ammonium nitrate, Grade B, GOST 2-2013",
+     "head": [
+      "Parameter",
+      "Limit",
+      "Typical"
+     ],
+     "rows": [
+      [
+       "Appearance",
+       "White or slightly coloured granules, free of mechanical impurities",
+       ""
+      ],
+      [
+       "Total nitrogen (nitrate + ammonium), as N, dry basis, % min",
+       "34.4",
+       "34.6"
+      ],
+      [
+       "Water content, hygroscopic, % max",
+       "0.3",
+       "0.3"
+      ],
+      [
+       "Water content, total, % max",
+       "0.6",
+       "0.4"
+      ],
+      [
+       "pH of 10 % aqueous solution, min",
+       "5.0",
+       "5.2"
+      ],
+      [
+       "Granules 1–4 mm, % min",
+       "95",
+       "97"
+      ],
+      [
+       "Granules 2–4 mm, % min",
+       "50",
+       "61"
+      ],
+      [
+       "Granules below 1 mm, % max",
+       "3",
+       "2"
+      ],
+      [
+       "Granules above 6 mm, %",
+       "0.0",
+       "0.0"
+      ],
+      [
+       "Static strength of granules, N per granule, min",
+       "7",
+       "7"
+      ],
+      [
+       "Free-flowing, %",
+       "100",
+       "100"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. Limits and test methods per GOST 2-2013. Typical values are indicative; the certificate of analysis for each shipment prevails. Additive: calcium and magnesium nitrates."
+    }
+   ],
+   "meta": {
+    "title": "Ammonium nitrate (AN) | Al Raas",
+    "description": "Granulated ammonium nitrate with 34.4 % nitrogen min, half nitrate and half ammonium, origin Kazakhstan."
+   }
+  },
+  "urea": {
+   "category": "fertilisers",
+   "name": "Urea",
+   "short": "Urea",
+   "grade": "Nitrogen fertiliser, N 46 %",
+   "summary": "Granular or prilled urea with 46 % nitrogen, the most concentrated solid nitrogen fertiliser.",
+   "lead": "High-nitrogen fertiliser in granular or prilled form, supplied in bulk or bagged.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Urea (carbamide, CO(NH₂)₂) with a nitrogen content of not less than 46 %, in granular or prilled form. Biuret, moisture and particle size follow the producer’s specification and are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Main and top dressing for cereals, rice, maize, cotton, sugar crops, vegetables and pasture; raw material for blends, resins and diesel exhaust fluid production (technical grade)."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In bulk or in 50 kg bags and 1 t big bags, by rail and by sea, on FCA, FOB, CFR, CIF or DAP terms. Spot lots and long-term supply agreements."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s certificate of quality for every lot, independent inspection at loading, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Product",
+     "Urea (carbamide), CO(NH₂)₂"
+    ],
+    [
+     "CAS",
+     "57-13-6"
+    ],
+    [
+     "HS code",
+     "3102 10"
+    ],
+    [
+     "Form",
+     "Granular or prilled"
+    ],
+    [
+     "Transport",
+     "Not classified as dangerous goods"
+    ],
+    [
+     "Packaging",
+     "In bulk, or in 50 kg bags and 1 t big bags"
+    ],
+    [
+     "Origin",
+     "Uzbekistan, Turkmenistan"
+    ],
+    [
+     "Documents",
+     "Certificate of quality per lot; independent inspection at loading; SDS on request"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "Urea, N 46 %",
+     "head": [
+      "Parameter",
+      "Granular",
+      "Prilled"
+     ],
+     "rows": [
+      [
+       "Appearance",
+       "White granules",
+       "White prills"
+      ],
+      [
+       "Total nitrogen (N), % wt. min",
+       "46.0",
+       "46.0"
+      ],
+      [
+       "Biuret, % wt. max",
+       "1.0",
+       "1.0"
+      ],
+      [
+       "Moisture, % wt. max",
+       "0.5",
+       "0.3"
+      ],
+      [
+       "Particle size",
+       "2–4 mm, 90 % min",
+       "1–2.8 mm, 90 % min"
+      ],
+      [
+       "Free-flowing",
+       "100 %",
+       "100 %"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. Specification per GOST 2081-2010 or the producer’s specification; low-biuret and technical grades on request."
+    }
+   ],
+   "meta": {
+    "title": "Urea | Al Raas",
+    "description": "Granular or prilled urea with 46 % nitrogen, the most concentrated solid nitrogen fertiliser."
+   }
+  },
+  "npk": {
+   "category": "fertilisers",
+   "name": "NPK compound fertilisers",
+   "short": "NPK compound fertilisers",
+   "grade": "NPK 15-15-15, NPK 20-20-20 and other grades",
+   "summary": "Granulated nitrogen-phosphorus-potassium compound fertilisers, balanced nutrition in every granule.",
+   "lead": "NPK compound fertilisers in standard and custom grades, in bulk or in big bags.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Granulated compound fertilisers in grades NPK 15-15-15, NPK 20-20-20 and others, including grades with sulphur and micronutrients. Grade, analysis and granule size are fixed in the contract against the producer’s specification."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Basal application for cereals, industrial crops, vegetables and fruit where a balanced supply of nitrogen, phosphorus and potassium is needed."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In bulk or in 50 kg bags and 1 t big bags, by rail and by sea, on FCA, FOB, CFR, CIF or DAP terms."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s certificate of quality for every lot, independent inspection at loading, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "NPK compound fertilisers | Al Raas",
+    "description": "Granulated nitrogen-phosphorus-potassium compound fertilisers, balanced nutrition in every granule."
+   }
+  },
+  "potassium-chloride": {
+   "category": "fertilisers",
+   "name": "Potassium chloride (MOP)",
+   "short": "Potassium chloride (MOP)",
+   "grade": "Potash fertiliser, K₂O 60 %",
+   "summary": "Granular and standard potassium chloride with 60 % K₂O min, the main potash fertiliser.",
+   "lead": "Potash fertiliser from producers, in bulk or big bags, for distributors, blenders and farms.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Potassium chloride (KCl, muriate of potash, MOP) with not less than 60 % K₂O, granular (pink or white) or standard. Form, size range and moisture are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Basal application for cereals, sugar beet, potatoes, oilseeds and pasture; raw material for NPK blends and the chemical industry."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In bulk or in 1 t big bags, by rail and by sea, on FCA, FOB, CFR, CIF or DAP terms. Spot lots and long-term supply agreements."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s certificate of quality for every lot, independent inspection at loading, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Potassium chloride (MOP) | Al Raas",
+    "description": "Granular and standard potassium chloride with 60 % K₂O min, the main potash fertiliser."
+   }
+  },
+  "metal-ores": {
+   "category": "ores",
+   "name": "Metal ores and concentrates",
+   "short": "Metal ores and concentrates",
+   "grade": "Iron, copper, manganese, chrome ores; concentrates",
+   "summary": "Iron, copper, manganese and chrome ores and concentrates, shipped in bulk from mines to steelmakers and smelters.",
+   "lead": "Ores and concentrates bought from mines and delivered to steel plants and smelters, with sampling and assay at loading.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Iron ore (fines, lump, concentrate and pellets), and copper, manganese and chrome ores and concentrates. Chemistry, size range and penalty elements are agreed for each contract, and the chemical composition of every lot is confirmed by assay at loading."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Iron and steel making, ferroalloy production, copper, zinc and lead smelting and refining."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In bulk by rail and by sea, with transshipment at port; containerised lots by agreement. Sampling, assay and draft survey are carried out by an independent inspector at loading."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of analysis, weight certificate and certificate of origin for every shipment."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Metal ores and concentrates | Al Raas",
+    "description": "Iron, copper, manganese and chrome ores and concentrates, shipped in bulk from mines to steelmakers and smelters."
+   }
+  },
+  "steel": {
+   "category": "steel",
+   "name": "Steel and steel products",
+   "short": "Steel and steel products",
+   "grade": "Billets, slabs, rebar, flat products, pipe, sections",
+   "summary": "Semi-finished and finished steel from mills: billets, slabs, rebar, flat products, pipe and sections.",
+   "lead": "Billets, slabs, rebar, flat-rolled products, pipe and sections from mills, to GOST, EN and ASTM standards.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Steel billets and slabs, reinforcing bar, wire rod, hot-rolled, cold-rolled and galvanised coil and plate, angles, channels, beams and welded or seamless pipe. Grades and standards (GOST, EN, ASTM, BS, JIS, GB), sizes and tolerances are agreed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Re-rolling, construction and infrastructure, manufacturing, pipelines, steel stockists and service centres."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "Break bulk by sea, by rail or in containers, on FCA, FOB, CFR, CIF or DAP terms; independent inspection at loading on request."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Mill test certificate to EN 10204 3.1, packing list and certificate of origin for every shipment."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Steel and steel products | Al Raas",
+    "description": "Semi-finished and finished steel from mills: billets, slabs, rebar, flat products, pipe and sections."
+   }
+  },
+  "non-ferrous-metals": {
+   "category": "nonferrous",
+   "name": "Non-ferrous metals and ferroalloys",
+   "short": "Non-ferrous metals and ferroalloys",
+   "grade": "Aluminium, copper, zinc, nickel, lead, ferroalloys",
+   "summary": "Copper cathodes and wire rod, aluminium and alloy ingots, zinc, nickel and lead, and ferroalloys from primary producers.",
+   "lead": "Primary aluminium, copper, zinc, nickel and lead, copper wire rod and ferroalloys, from producers to manufacturers and traders.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Copper cathodes and copper wire rod, primary aluminium ingots and aluminium alloys, zinc and lead ingots, nickel cathodes and briquettes, and ferroalloys (ferrosilicon, ferromanganese, ferrochrome). Brand, chemistry and lot size are agreed in the contract; LME-registered brands are available on request."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Cable and wire, electrical and electronic products, construction, packaging, transport, galvanising, batteries, stainless and alloy steel making."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In containers or break bulk by sea, or by rail, on FCA, FOB, CFR, CIF or DAP terms. Weight and quality are confirmed by an independent inspector at loading."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s certificate of analysis, weight certificate, packing list and certificate of origin for every shipment."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Non-ferrous metals and ferroalloys | Al Raas",
+    "description": "Copper cathodes and wire rod, aluminium and alloy ingots, zinc, nickel and lead, and ferroalloys from primary producers."
+   }
+  },
+  "sulphur": {
+   "category": "chemicals",
+   "name": "Sulphur, granulated and pastillated",
+   "short": "Sulphur, granulated and pastillated",
+   "grade": "Grade 9998, 99.98 % min",
+   "summary": "Gas-recovered technical sulphur in granules or pastilles, sulphur 99.98 % min, ash 0.02 % max.",
+   "lead": "Technical-grade elemental sulphur recovered from natural gas processing, supplied as granules (pellets) or pastilles.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Bright yellow formed sulphur of Grade 9998: sulphur content not less than 99.98 %, ash not more than 0.02 %, organic matter not more than 0.01 %, water not more than 0.2 %. The formed product (granules or pastilles) is dust-free in handling, flows freely and is not treated as dangerous goods in transport."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Sulphuric acid and phosphate fertiliser production, carbon disulphide, rubber vulcanisation, pulp and paper, dyes and other chemical uses."
+      }
+     ]
+    },
+    {
+     "h": "Packaging and delivery",
+     "body": [
+      {
+       "t": "p",
+       "text": "Supplied in bulk or in polyethylene / paper bags up to 50 kg and big bags. Delivery by rail in bulk, or transshipped at a Baltic or Black Sea port and shipped to the buyer’s port; terms FOB, CFR, CIF or DAP by agreement. Shelf life 12 months from the date of shipment subject to storage away from heat, ignition sources and oxidisers."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Certificate of Analysis for every lot, Al Raas product specification, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Formula / CAS / EC",
+     "S / 7704-34-9 / 231-722-6"
+    ],
+    [
+     "HS code",
+     "2503 00"
+    ],
+    [
+     "Form",
+     "Granules (pellets) or pastilles"
+    ],
+    [
+     "Transport",
+     "UN 1350, Class 4.1, PG III; formed sulphur is not treated as dangerous goods, not a marine pollutant"
+    ],
+    [
+     "Packaging",
+     "In bulk, or in PE / paper bags up to 50 kg and big bags"
+    ],
+    [
+     "Shelf life",
+     "12 months from shipment, subject to storage conditions"
+    ],
+    [
+     "Documents",
+     "Certificate of Analysis per lot; SDS on request"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "Grade 9998",
+     "head": [
+      "Parameter",
+      "Grade 9998"
+     ],
+     "rows": [
+      [
+       "Appearance",
+       "Bright yellow solid, granules (pellets) or pastilles"
+      ],
+      [
+       "Sulphur (S), % wt. min",
+       "99.98"
+      ],
+      [
+       "Ash, % wt. max",
+       "0.02"
+      ],
+      [
+       "Organic matter, % wt. max",
+       "0.01"
+      ],
+      [
+       "Acidity (as H₂SO₄), % wt. max",
+       "0.0015"
+      ],
+      [
+       "Water, % wt. max",
+       "0.2"
+      ],
+      [
+       "Fraction 0.5–8 mm, % wt. min",
+       "75"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. The 0.5–8 mm fraction requirement applies to pastillated product."
+    }
+   ],
+   "meta": {
+    "title": "Sulphur, granulated and pastillated | Al Raas",
+    "description": "Gas-recovered technical sulphur in granules or pastilles, sulphur 99.98 % min, ash 0.02 % max."
+   }
+  },
+  "sulphuric-acid": {
+   "category": "chemicals",
+   "name": "Technical sulphuric acid",
+   "short": "Technical sulphuric acid",
+   "grade": "H₂SO₄ 92.5 % min, TDS 2061-2023",
+   "summary": "Technical sulphuric acid, Grades 1 and 2, monohydrate content 92.5 % min, produced in Turkmenistan.",
+   "lead": "Technical sulphuric acid for fertiliser production, metallurgy and the chemical industry, in rail tank cars and ISO tank containers.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Technical sulphuric acid to TDS 2061-2023 (Turkmenistan), Grades 1 and 2, with a monohydrate (H₂SO₄) content of not less than 92.5 %. Grade 1 is also specified for iron, residue after ignition and colour. Measured values for each lot are stated on the producer’s Quality Certificate."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Phosphate and compound fertiliser production, ore leaching and hydrometallurgy, metal pickling, water treatment, oil refining and chemical synthesis."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In rail tank cars or ISO tank containers as agreed in the contract, on FCA, FOB, CFR, CIF or DAP terms. Sulphuric acid is a class 8 corrosive substance (UN 1830, PG II) and travels under dangerous goods rules."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s Quality Certificate for every lot (batch no., weight, tank no., test results), Al Raas product specification, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Formula / CAS / EC",
+     "H₂SO₄ / 7664-93-9 / 231-639-5"
+    ],
+    [
+     "HS code",
+     "2807 00 000 0"
+    ],
+    [
+     "Density at 20 °C",
+     "approx. 1.83 g/cm³ (93 % H₂SO₄)"
+    ],
+    [
+     "Transport",
+     "UN 1830 SULPHURIC ACID (with more than 51 % acid), Class 8, PG II"
+    ],
+    [
+     "Packaging",
+     "Rail tank cars or ISO tank containers, as agreed in the contract"
+    ],
+    [
+     "Origin",
+     "Turkmenistan"
+    ],
+    [
+     "Documents",
+     "Producer’s Quality Certificate per lot (batch no., weight, tank no., test results); SDS on request"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "Technical grade, TDS 2061-2023",
+     "head": [
+      "Parameter",
+      "Grade 1",
+      "Grade 2",
+      "Typical analysis"
+     ],
+     "rows": [
+      [
+       "Mass fraction of monohydrate (H₂SO₄), % min",
+       "92.5",
+       "92.5",
+       "93.32"
+      ],
+      [
+       "Mass fraction of iron (Fe), % max",
+       "0.02",
+       "0.1",
+       "0.011"
+      ],
+      [
+       "Mass fraction of residue after ignition, % max",
+       "0.05",
+       "Not standardised",
+       "0.012"
+      ],
+      [
+       "Colour, ml of reference solution, max",
+       "6",
+       "Not standardised",
+       "6"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. Requirements per TDS 2061-2023 (Turkmenistan). Typical analysis is taken from the producer’s Quality Certificate for a Grade 1 lot."
+    }
+   ],
+   "meta": {
+    "title": "Technical sulphuric acid | Al Raas",
+    "description": "Technical sulphuric acid, Grades 1 and 2, monohydrate content 92.5 % min, produced in Turkmenistan."
+   }
+  },
+  "phosphoric-acid": {
+   "category": "chemicals",
+   "name": "Thermal orthophosphoric acid 73 %",
+   "short": "Thermal orthophosphoric acid 73 %",
+   "grade": "H₃PO₄ 73 % min, GOST 10678-2019, Grades A and B",
+   "summary": "Thermal orthophosphoric acid 73 %, Grades A and B to GOST 10678-2019, produced in Kazakhstan.",
+   "lead": "High-purity thermal orthophosphoric acid for the food and chemical industries and fertiliser production, in ISO tanks, rail tank cars and IBCs.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Thermal orthophosphoric acid to GOST 10678-2019 with an H₃PO₄ content of not less than 73 %. Grade A has low impurity limits, including arsenic, fluorine, cadmium and mercury; Grade B, 1st grade, is supplied at 73 % or at 78–80 % on request. Measured values for each lot are given on the producer’s Certificate of Analysis."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Phosphates and detergents, metal treatment and phosphating, water treatment, chemical synthesis and fertiliser production (Grade B)."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In 316L stainless ISO tank containers (T14, about 30 t net per 20-ft tank), rail tank cars and IBCs, on FCA, FOB, CFR, CIF or DAP terms. Freezing point −17 °C, so no heating is required in transit. Orthophosphoric acid is a class 8 corrosive substance (UN 1805, PG III) and not a marine pollutant. Shelf life 6 months from the date of manufacture in closed acid-resistant containers."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s Certificate of Analysis for every lot, Al Raas product specification, Safety Data Sheet on request."
+      }
+     ]
+    }
+   ],
+   "facts": [
+    [
+     "Formula / CAS / EC",
+     "H₃PO₄ / 7664-38-2 / 231-633-2"
+    ],
+    [
+     "HS code",
+     "2809 20 000 0"
+    ],
+    [
+     "Density at 20 °C",
+     "1.572 g/cm³ (75 %); approx. 1.55 g/cm³ (73 %)"
+    ],
+    [
+     "Freezing point",
+     "−17 °C (75 %); no heating required in transit"
+    ],
+    [
+     "Transport",
+     "UN 1805 PHOSPHORIC ACID, SOLUTION, Class 8, PG III; not a marine pollutant"
+    ],
+    [
+     "Packaging",
+     "ISO tank containers (316L stainless, T14), rail tank cars, IBCs; about 30 t net per 20-ft tank"
+    ],
+    [
+     "Shelf life",
+     "6 months from date of manufacture in closed acid-resistant containers"
+    ],
+    [
+     "Origin",
+     "Kazakhstan"
+    ],
+    [
+     "Documents",
+     "Producer’s Certificate of Analysis per lot; SDS on request"
+    ]
+   ],
+   "specs": [
+    {
+     "title": "Thermal orthophosphoric acid 73 %, GOST 10678-2019",
+     "head": [
+      "Parameter",
+      "Grade A",
+      "Grade B, 1st grade"
+     ],
+     "rows": [
+      [
+       "Appearance",
+       "Colourless, transparent liquid (15–20 mm layer)",
+       "Colourless or faint yellow tint"
+      ],
+      [
+       "Orthophosphoric acid (H₃PO₄), % min",
+       "73",
+       "73 (78–80 on request)"
+      ],
+      [
+       "Chlorides, % max",
+       "0.005",
+       "0.01"
+      ],
+      [
+       "Sulphates, % max",
+       "0.010",
+       "0.015"
+      ],
+      [
+       "Nitrates, % max",
+       "0.0003",
+       "0.0005"
+      ],
+      [
+       "Iron (Fe), % max",
+       "0.002",
+       "0.010"
+      ],
+      [
+       "Heavy metals of the H₂S group (as Pb), % max",
+       "0.0005",
+       "0.002"
+      ],
+      [
+       "Arsenic (As), % max",
+       "0.0003",
+       "0.006"
+      ],
+      [
+       "Reducing substances (as H₃PO₃), % max",
+       "0.1",
+       "0.2"
+      ],
+      [
+       "Metaphosphoric acid (HPO₃)",
+       "Passes test",
+       "Passes test"
+      ],
+      [
+       "Suspended particles",
+       "Passes test",
+       "Passes test"
+      ],
+      [
+       "Yellow phosphorus (P₄)",
+       "Passes test",
+       "Not standardised"
+      ],
+      [
+       "Fluorine (F), % max",
+       "0.001",
+       "Not standardised"
+      ],
+      [
+       "Cadmium (Cd), % max",
+       "0.0001",
+       "Not standardised"
+      ],
+      [
+       "Mercury (Hg), % max",
+       "0.0001",
+       "Not standardised"
+      ]
+     ],
+     "note": "Values per the producer’s technical specification; measured values for each lot are given on the Certificate of Analysis accompanying the shipment. For Grade B used in fertiliser production, chlorides, sulphates, nitrates, iron, heavy metals, arsenic, reducing substances, HPO₃ and suspended particles are not determined. Test methods per GOST 10678-2019."
+    }
+   ],
+   "meta": {
+    "title": "Thermal orthophosphoric acid 73 % | Al Raas",
+    "description": "Thermal orthophosphoric acid 73 %, Grades A and B to GOST 10678-2019, produced in Kazakhstan."
+   }
+  },
+  "methanol": {
+   "category": "chemicals",
+   "name": "Methanol",
+   "short": "Methanol",
+   "grade": "Grade A, GOST 2222 / IMPCA",
+   "summary": "Technical methanol, grade A to GOST 2222 and the IMPCA specification, for the chemical industry.",
+   "lead": "Methanol from producers for chemical and petrochemical plants, in bulk by tank car and vessel.",
+   "sections": [
+    {
+     "h": "Product",
+     "body": [
+      {
+       "t": "p",
+       "text": "Technical methanol, grade A to GOST 2222-95, purity 99.85 % min in line with the IMPCA specification. Quality parameters are fixed in the contract."
+      }
+     ]
+    },
+    {
+     "h": "Applications",
+     "body": [
+      {
+       "t": "p",
+       "text": "Formaldehyde and resins, MTBE, acetic acid, biodiesel, olefins (MTO), solvents and antifreeze."
+      }
+     ]
+    },
+    {
+     "h": "Supply and logistics",
+     "body": [
+      {
+       "t": "p",
+       "text": "In rail tank cars, ISO tank containers or chemical tankers, on FCA, FOB, CFR, CIF or DAP terms. Methanol is a class 3 flammable liquid with subsidiary hazard 6.1 (UN 1230) and travels under dangerous goods rules."
+      }
+     ]
+    },
+    {
+     "h": "Documents",
+     "body": [
+      {
+       "t": "p",
+       "text": "Producer’s quality certificate, Certificate of Quality and Quantity issued by an independent inspector at loading, Safety Data Sheet."
+      }
+     ]
+    }
+   ],
+   "facts": [],
+   "specs": [],
+   "meta": {
+    "title": "Methanol | Al Raas",
+    "description": "Technical methanol, grade A to GOST 2222 and the IMPCA specification, for the chemical industry."
+   }
+  }
+ },
+ "productsLead": "We supply petroleum products, ores, steel, non-ferrous metals, industrial chemicals and mineral fertilisers directly from producers, with delivery to your port.",
+ "advantages": {
+  "title": "Our key advantages",
+  "items": [
+   {
+    "h": "Logistics under control",
+    "p": "An established rail and sea logistics system, with the cargo monitored at every stage from the producing plant to the destination station or port."
+   },
+   {
+    "h": "Direct contracts with producers",
+    "p": "Goods ship from the plant straight to the end user, avoiding the losses and quality deterioration that come with transshipment."
+   },
+   {
+    "h": "Reliable payments",
+    "p": "International banks, settlement in multiple currencies, letters of credit and bank guarantees."
+   },
+   {
+    "h": "Thorough compliance",
+    "p": "KYC and AML checks on every counterparty, and every deal screened against sanctions restrictions."
+   },
+   {
+    "h": "The full supply chain",
+    "p": "Procurement, trade finance, logistics, insurance and warehousing, through to the sale of the product."
+   },
+   {
+    "h": "Quality and quantity control",
+    "p": "Independent inspection of every lot and a full set of shipping documents."
+   },
+   {
+    "h": "Flexible terms",
+    "p": "Spot deliveries and long-term contracts on Incoterms bases: FCA, FOB, CFR, CIF, DAP and others."
+   }
+  ]
+ },
+ "steps": {
+  "title": "From enquiry to delivery in four steps",
+  "items": [
+   {
+    "h": "Enquiry",
+    "p": "You send the product, grade, volume and destination. We confirm availability within one business day."
+   },
+   {
+    "h": "Specification and offer",
+    "p": "You receive the specification, delivery basis and price. The producer’s current certificate is available on request."
+   },
+   {
+    "h": "Contract and documents",
+    "p": "Al Raas contracts with the producer and with you; quality, weight and shipping documents are agreed before loading."
+   },
+   {
+    "h": "Shipment and delivery",
+    "p": "Loading is monitored, each lot ships with its certificate, and we track the consignment to your port or terminal."
+   }
+  ]
+ },
+ "values": {
+  "title": "Our values",
+  "items": [
+   {
+    "h": "Responsibility",
+    "p": "We build our work on transparency, business ethics and accountability for results at every stage of every project."
+   },
+   {
+    "h": "Flexibility and adaptability",
+    "p": "We respond quickly to market change, assessing every task in terms of capital, risk and opportunities for sustainable growth."
+   },
+   {
+    "h": "Focus on results",
+    "p": "We turn strategies and investment decisions into practical mechanisms for business development and growth."
+   },
+   {
+    "h": "International expertise",
+    "p": "We understand international markets, deals and trade-and-investment processes in depth, combining a strategic approach with hands-on experience."
+   }
+  ]
+ },
+ "hero": {
+  "title": "Straight from the producer to your terminal",
+  "lead": "Al Raas supplies petroleum products, metal ores, steel and steel products, non-ferrous metals and ferroalloys, industrial chemicals and mineral fertilisers. We contract directly with producers and ship from the plant straight to the end user with a full set of shipping documents."
+ },
+ "intro": "Energy and industrial commodities, bought directly from producers",
+ "aboutTeaser": {
+  "title": "Direct contracts, transparent deliveries",
+  "text": "Al Raas Commodities Trading FZCO is an independent trading company based in Dubai. We work directly with commodity producers in Central Asia, contract the product, arrange transport to the buyer’s port or terminal and hand over every shipment with the producer’s quality certificate and our own specification."
+ },
+ "about": {
+  "h1": "About Al Raas",
+  "lead": "An independent commodities trading company in Dubai. We supply petroleum products, metal ores, steel, non-ferrous metals, industrial chemicals and mineral fertilisers under direct contracts with producers, from the plant to the destination station or port.",
+  "blocks": [
+   {
+    "h": "Who we are",
+    "body": [
+     {
+      "t": "p",
+      "text": "Al Raas Commodities Trading FZCO is registered in the DMCC Free Zone in Dubai and operates from Jumeirah Lakes Towers. Our lines of business:"
+     },
+     {
+      "t": "ul",
+      "items": [
+       [
+        "Petroleum products:",
+        "Petroleum products: diesel fuel, fuel oil, gasoline, jet kerosene and naphtha for international markets outside the UAE."
+       ],
+       [
+        "Metal ores:",
+        "Metal ores: iron, copper, manganese and chrome ores and concentrates for metallurgical plants, with the chemical composition of every lot confirmed."
+       ],
+       [
+        "Steel and steel products:",
+        "Steel and steel products: billets, slabs, rebar, flat-rolled products, pipe and sections to GOST, EN and ASTM standards."
+       ],
+       [
+        "Non-ferrous metals:",
+        "Non-ferrous metals: aluminium, copper, zinc, nickel and lead, as well as ferroalloys."
+       ],
+       [
+        "Industrial chemicals:",
+        "Industrial chemicals: basic chemicals (acids, alkalis, methanol, sulphur) for industrial plants, in compliance with dangerous goods transport requirements."
+       ],
+       [
+        "Mineral fertilisers:",
+        "Mineral fertilisers: urea, ammonium nitrate, MAP, NPK and potassium chloride, in bulk and in big bags."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h": "How we work",
+    "body": [
+     {
+      "t": "ul",
+      "items": [
+       [
+        "Logistics under control.",
+        "Logistics under control. An established rail and sea logistics system, with the cargo monitored at every stage from the producing plant to the destination station or port."
+       ],
+       [
+        "Direct contracts with producers.",
+        "Direct contracts with producers. Goods ship from the plant straight to the end user, avoiding the losses and quality deterioration that come with transshipment."
+       ],
+       [
+        "Reliable payment infrastructure.",
+        "Reliable payment infrastructure. We work with international banks, settle in multiple currencies and use letters of credit and bank guarantees."
+       ],
+       [
+        "Thorough compliance.",
+        "Thorough compliance. Every counterparty goes through KYC and AML checks, and every deal is screened against sanctions restrictions."
+       ],
+       [
+        "The full supply chain.",
+        "The full supply chain. Procurement, trade finance, logistics, insurance and warehousing, through to the sale of the product."
+       ],
+       [
+        "Independent quality and quantity control",
+        "Independent quality and quantity control of every lot, and a full set of shipping documents."
+       ],
+       [
+        "Flexible terms.",
+        "Flexible terms. Spot deliveries and long-term contracts on Incoterms bases (FCA, FOB, CFR, CIF, DAP and others)."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "what": {
+   "title": "What we do",
+   "items": [
+    "Developing export and import supply channels",
+    "Finding, analysing and developing promising international sales markets",
+    "Identifying and engaging reliable buyers and suppliers in target markets",
+    "Developing new product lines and building efficient export routes",
+    "Calculating supply economics and assessing the commercial efficiency of foreign-trade deals",
+    "Organising and supporting international trade operations end to end, managing commodity flows and optimising logistics chains"
+   ]
+  },
+  "partners": {
+   "title": "Partnership without borders",
+   "text": "We are open to business cooperation on mutually beneficial terms and consider a range of formats, from joint projects and strategic alliances to direct investment. We welcome business proposals from all regions of the world, and especially offers from producers, refineries, mines and mills looking for reliable sales channels.",
+   "items": [
+    "Joint ventures and alliances",
+    "Joint project financing",
+    "Suppliers and contractors",
+    "Mergers and acquisitions"
+   ],
+   "links": [
+    "/contact/?type=partner"
+   ]
+  }
+ },
+ "contact": {
+  "h1": "Contact",
+  "lead": "Send us the product, grade, volume and destination, and we will come back within one business day.",
+  "office": "Our office is in JBC4, Jumeirah Lakes Towers, Dubai. Meetings by appointment.",
+  "types": [
+   [
+    "buyer",
+    "Buyer"
+   ],
+   [
+    "supplier",
+    "Supplier or producer"
+   ],
+   [
+    "partner",
+    "Partner"
+   ],
+   [
+    "other",
+    "Other"
+   ]
+  ],
+  "map": "https://www.google.com/maps?q=JBC4%2C+Jumeirah+Lakes+Towers%2C+Dubai&z=16&hl=en&output=embed",
+  "mapLink": "https://www.google.com/maps/search/?api=1&query=JBC4+Jumeirah+Lakes+Towers+Dubai"
+ },
+ "footer": {
+  "tag": "Commodities from Central Asia to world markets"
+ },
+ "cta": {
+  "title": "Let’s talk about your next cargo",
+  "text": "Send the product, grade, volume and destination. We reply within one business day with availability, specification and delivery options."
+ }
+}
